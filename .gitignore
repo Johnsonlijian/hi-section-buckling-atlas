@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf_tex
+tools/
+rounds/
+logs/
+submission/**/main.tex
+submission/**/cover_letter.tex
+submission/**/main.pdf
+.env
+.env.*

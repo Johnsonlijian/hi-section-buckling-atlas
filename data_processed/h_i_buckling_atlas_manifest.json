@@ -1,0 +1,12 @@
+{
+  "adaptive_n": 2000,
+  "domain": "H/I only; L/H in [12,60]; elastic axial compression",
+  "failure_rate": 0.0,
+  "failures": [],
+  "main_lhs_n": 5000,
+  "n_failed": 0,
+  "n_success": 7000,
+  "n_total": 7000,
+  "output": "data_processed\\h_i_buckling_atlas.parquet",
+  "seed": 20260526
+}

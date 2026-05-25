@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\caption{Practical interpretation of the coupled-section/isolated-plate ratio. The entries are elastic screening guidance only and are not design resistance rules.}
+\label{tab:practical-interpretation}
+\footnotesize
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.40\linewidth}@{}}
+\toprule
+Ratio range & Elastic interpretation & Practical use boundary \\
+\midrule
+$R_{\mathrm{FI}}<1.0$ & Coupled local branch lower than the isolated-plate baseline & Use FSM or shell checking; do not treat the isolated minimum as a guaranteed lower-envelope reference \\
+$1.0\leq R_{\mathrm{FI}}<1.5$ & Near-baseline response & Use as a reasonable preliminary elastic reference, within the declared H/I domain \\
+$1.5\leq R_{\mathrm{FI}}<2.0$ & Moderate discrepancy & Do not convert the elastic gap into strength reserve without nonlinear evidence \\
+$R_{\mathrm{FI}}\geq2.0$ & Large discrepancy & Treat as a modelling-difference flag, not a code-reduction rule or resistance factor \\
+\bottomrule
+\end{tabular}
+\end{table}

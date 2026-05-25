@@ -1,0 +1,19 @@
+{
+  "adaptive_cases": 2000,
+  "ambiguous_pct": 0.0,
+  "cases": 7000,
+  "fe_median_error_pct": 2.3779978210779067,
+  "fe_p95_error_pct": 3.137915594237633,
+  "lhs_cases": 5000,
+  "member_scale_pct": 98.94285714285715,
+  "ratio_1_1p5_pct": 52.214285714285715,
+  "ratio_gt_2_pct": 20.12857142857143,
+  "ratio_lt_1_pct": 1.5285714285714287,
+  "ratio_max": 4.875257335143592,
+  "ratio_median": 1.4560518302241674,
+  "ratio_min": 0.15315188822346457,
+  "ratio_p05": 1.0938934497586665,
+  "ratio_p95": 2.806322932268746,
+  "short_wave_pct": 1.0571428571428572,
+  "validation_cases": 30
+}

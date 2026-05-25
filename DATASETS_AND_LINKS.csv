@@ -1,0 +1,9 @@
+name,path,type,redistribution_status,description
+H/I atlas,data_processed/h_i_buckling_atlas.parquet,derived parquet,included,Generated finite-strip atlas used for manuscript statistics and figures
+H/I atlas manifest,data_processed/h_i_buckling_atlas_manifest.json,derived metadata,included,Sample counts and failure summary
+FSM-vs-FE numerical check,validation/hi_only/fsm_vs_fe_v2/fsm_vs_fe.csv,derived numerical-check table,included,30-case H/I finite-strip versus shell-FE gate
+Mesh convergence,validation/hi_only/mesh_convergence/mesh_convergence_summary.csv,derived numerical-check table,included,Five-case shell-FE mesh convergence summary
+Scientific figures,submission/tws_hi/figures,generated figures,included,Script-generated manuscript figure assets
+Manuscript tables,submission/tws_hi/tables,generated tables,included,Script-generated manuscript table inputs
+CalculiX binary,tools/calculix,third-party software,excluded,Users should install CalculiX separately if rerunning shell-FE decks
+External standards,N/A,third-party documents,excluded,Referenced standards are not redistributed
